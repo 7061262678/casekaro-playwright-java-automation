@@ -158,11 +158,21 @@ CI/CD expansion
 
 
 
+🧪 Test Execution Proof
+
+This project was executed locally using Command Prompt (CMD) with Maven.
+
+All validations were verified using assertions without try–catch blocks.
+
+
+
 👤 Author
 
 
 
 SAKSHI KUMARI
+
+
 
 
 
